@@ -37,13 +37,13 @@ modules:
       - install -Dm644 desktop/icon.png /app/share/icons/hicolor/512x512/apps/jp.nonbili.nora.png
     sources:
       - type: archive
-        url: https://github.com/nonbili/Nora-Desktop/releases/download/v0.9.2/source.tar.gz
-        sha256: 417b02a024e5fd358b0a3772a1870bd1dd7c4755adac95ed3608f0c1f03e707f
+        url: https://github.com/nonbili/Nora-Desktop/releases/download/v0.9.3/source.tar.gz
+        sha256: a84cae74731bf4f0419e8ef5384374c3222cd95ba408263bf20f9ae09b2d27a6
         strip-components: 0
 
       - type: archive
-        url: https://github.com/nonbili/Nora-Desktop/releases/download/v0.9.2/node_modules-x64.tar.gz
-        sha256: cf4144914fdfacf91156e161447a424c1bfd885703573d981d816b5b1c5aea9a
+        url: https://github.com/nonbili/Nora-Desktop/releases/download/v0.9.3/node_modules-x64.tar.gz
+        sha256: 2532041f0944a3d2e0162000faed0388b73b14fda1df6edf515423b0f480c874
         dest: node_modules
         only-arches: [x86_64]
 
@@ -61,8 +61,8 @@ modules:
         only-arches: [x86_64]
 
       - type: archive
-        url: https://github.com/nonbili/Nora-Desktop/releases/download/v0.9.2/node_modules-arm64.tar.gz
-        sha256: ca0a9f7c79b22b75e5462a8ed9defdde591f3c2ca0a40b442dfe02075f83d16d
+        url: https://github.com/nonbili/Nora-Desktop/releases/download/v0.9.3/node_modules-arm64.tar.gz
+        sha256: f51b240a5f777dc93d8d3265ff009e0749306b99f10b818b9da2832ecc7ea04a
         dest: node_modules
         only-arches: [aarch64]
 
